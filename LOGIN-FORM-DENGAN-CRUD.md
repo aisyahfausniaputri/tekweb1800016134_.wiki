@@ -38,6 +38,10 @@ Sebelum memulai kita harus menyalakan XAMPP terlebih dahulu
 
 ![image](https://user-images.githubusercontent.com/62318719/87690541-700cac80-c73e-11ea-8462-e9f85d1c5577.png)
 
+![image](https://user-images.githubusercontent.com/62318719/87690857-ced22600-c73e-11ea-8634-0ad65ff75fae.png)
+
+4. Ini hasil coodingan saya pada view_tambah_data.php
+
 
 
 
