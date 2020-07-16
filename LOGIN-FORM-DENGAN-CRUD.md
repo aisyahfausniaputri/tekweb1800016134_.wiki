@@ -42,6 +42,10 @@ Sebelum memulai kita harus menyalakan XAMPP terlebih dahulu
 
 4. Ini hasil coodingan saya pada view_tambah_data.php
 
+![image](https://user-images.githubusercontent.com/62318719/87691129-1eb0ed00-c73f-11ea-9097-a0009c8f27fd.png)
+
+5.  Ini hasil coodingan saya pada Login.php
+
 
 
 
