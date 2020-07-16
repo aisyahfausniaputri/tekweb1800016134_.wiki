@@ -80,6 +80,13 @@ Sebelum memulai kita harus menyalakan XAMPP terlebih dahulu
 11. Kemudian Masukan Email Dan Password Sesuai Pada Database Lalu Login
 
 
+![image](https://user-images.githubusercontent.com/62318719/87694143-ae0bcf80-c742-11ea-9e22-cb577b58c13e.png)
+
+
+12. Selanjutnya, Berikut adalah Tampilan Pada Halaman User Ketika Sudah Login, Disini Kita Bisa Melakukan CRUD
+
+
+
 
 
 
