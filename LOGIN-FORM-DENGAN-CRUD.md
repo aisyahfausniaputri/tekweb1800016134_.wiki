@@ -96,6 +96,11 @@ Sebelum memulai kita harus menyalakan XAMPP terlebih dahulu
 
 14. Sebagai Contohnya Kita Tulis di Putryunan Dan Emailnya Yunan@gmail.com Lalu Klik Simpan Data
 
+![image](https://user-images.githubusercontent.com/62318719/87695043-d8aa5800-c743-11ea-89de-c9cfdb82b5e4.png)
+
+
+15. Data Yang Kita Simpan Tadi Akan Masuk Ke Table Dan Tampilan Seperti Ini
+
 
 
 
