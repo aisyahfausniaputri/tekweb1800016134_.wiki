@@ -101,6 +101,11 @@ Sebelum memulai kita harus menyalakan XAMPP terlebih dahulu
 
 15. Data Yang Kita Simpan Tadi Akan Masuk Ke Table Dan Tampilan Seperti Ini
 
+![image](https://user-images.githubusercontent.com/62318719/87695225-15764f00-c744-11ea-9315-091c6f9be58b.png)
+
+
+16. Lalu Kita Coba Edit (Update) Data Yang Sudah Kita Tambahkan Tadi, Maka Tampilan akan seperti ini 
+
 
 
 
