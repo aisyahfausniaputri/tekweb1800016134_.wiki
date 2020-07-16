@@ -18,6 +18,8 @@ Sebelum memulai kita harus menyalakan XAMPP terlebih dahulu
 ![image](https://user-images.githubusercontent.com/62318719/87689339-f0321280-c73c-11ea-9c6f-c253a88efe35.png)
 
 
+![image](https://user-images.githubusercontent.com/62318719/87689556-38513500-c73d-11ea-8c08-6bdb4bcf2341.png)
+
 2. Ini hasil coodingan saya pada 
 
 
