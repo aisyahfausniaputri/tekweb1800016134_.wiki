@@ -85,6 +85,11 @@ Sebelum memulai kita harus menyalakan XAMPP terlebih dahulu
 
 12. Selanjutnya, Berikut adalah Tampilan Pada Halaman User Ketika Sudah Login, Disini Kita Bisa Melakukan CRUD
 
+![image](https://user-images.githubusercontent.com/62318719/87694412-08a52b80-c743-11ea-87fe-4aace9f48b73.png)
+
+
+13. Pada saat kita Klik Menambahkan Data maka Tampilan Akan Seperti gambar di bawah ini
+
 
 
 
