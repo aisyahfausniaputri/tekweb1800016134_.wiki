@@ -36,5 +36,8 @@ Sebelum memulai kita harus menyalakan XAMPP terlebih dahulu
 
 3. Ini hasil coodingan saya pada user_view_edit.php
 
+![image](https://user-images.githubusercontent.com/62318719/87690541-700cac80-c73e-11ea-8462-e9f85d1c5577.png)
+
+
 
 
