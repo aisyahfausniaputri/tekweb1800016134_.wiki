@@ -91,6 +91,13 @@ Sebelum memulai kita harus menyalakan XAMPP terlebih dahulu
 13. Pada saat kita Klik Menambahkan Data maka Tampilan Akan Seperti gambar di bawah ini
 
 
+![image](https://user-images.githubusercontent.com/62318719/87694780-76e9ee00-c743-11ea-8311-2cfaeeff6e5a.png)
+
+
+14. Sebagai Contohnya Kita Tulis di Putryunan Dan Emailnya Yunan@gmail.com Lalu Klik Simpan Data
+
+
+
 
 
 
