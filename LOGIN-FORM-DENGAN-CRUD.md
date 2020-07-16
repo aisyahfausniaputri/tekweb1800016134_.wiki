@@ -28,6 +28,9 @@ Sebelum memulai kita harus menyalakan XAMPP terlebih dahulu
 
 2. Ini hasil coodingan saya pada user_view.php
 
+![image](https://user-images.githubusercontent.com/62318719/87690062-d34a0f00-c73d-11ea-8cb1-15f121a07523.png)
+
+
 
 
 
