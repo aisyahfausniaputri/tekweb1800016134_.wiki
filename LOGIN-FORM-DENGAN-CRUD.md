@@ -118,6 +118,11 @@ Sebelum memulai kita harus menyalakan XAMPP terlebih dahulu
 
 18. Tampilan Akan Berubah Seperti Ini Setelah Kita Edit Data (Update)
 
+![image](https://user-images.githubusercontent.com/62318719/87695905-f4622e00-c744-11ea-89eb-e82029054082.png)
+
+
+19. Kita Coba Untuk Delete Data Dan Akan Muncul Alert Seperti Ini " Apakah Anda Yakin Akan Menghapus Data" ?
+
 
 
 
