@@ -70,7 +70,10 @@ Sebelum memulai kita harus menyalakan XAMPP terlebih dahulu
 
 9. Tampilan Email Dan Password Pada Database Yang Akan Kita Gunakan Untuk Login CRUD
 
+![image](https://user-images.githubusercontent.com/62318719/87693430-d1824a80-c741-11ea-9023-1c480d4dedeb.png)
 
+
+10. Kemudian, Saya login dengan Email yang sudah saya buat di database tadi tetapi saya salahin passwordnya dan tampilan yang akan muncul akan seperti gambar di bawah ini
 
 
 
