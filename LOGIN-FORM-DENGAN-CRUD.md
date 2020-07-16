@@ -15,5 +15,9 @@ Sebelum memulai kita harus menyalakan XAMPP terlebih dahulu
 
 1. Pertama, saya akan menunjukkan hasil coodingan saya pada user_form.php
 
+![image](https://user-images.githubusercontent.com/62318719/87689339-f0321280-c73c-11ea-9c6f-c253a88efe35.png)
+
+
+2. Ini hasil coodingan saya pada 
 
 
