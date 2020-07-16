@@ -53,6 +53,12 @@ Sebelum memulai kita harus menyalakan XAMPP terlebih dahulu
 ![image](https://user-images.githubusercontent.com/62318719/87692181-4fdded00-c740-11ea-81dc-cab62570b3f7.png)
 
 
+![image](https://user-images.githubusercontent.com/62318719/87692337-7f8cf500-c740-11ea-978d-d9eba070b860.png)
+
+
+
+7. Selanjutnya, saya akan menunjukkan tampilan pada Login Form Dengan CRUD
+
 
 
 
