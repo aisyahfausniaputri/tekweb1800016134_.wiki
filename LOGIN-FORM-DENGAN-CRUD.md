@@ -46,6 +46,12 @@ Sebelum memulai kita harus menyalakan XAMPP terlebih dahulu
 
 5.  Ini hasil coodingan saya pada Login.php
 
+![image](https://user-images.githubusercontent.com/62318719/87691533-87986500-c73f-11ea-87c3-face8178e42c.png)
+
+6. Ini hasil coodingan saya pada User.php
+
+
+
 
 
 
