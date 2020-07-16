@@ -124,6 +124,12 @@ Sebelum memulai kita harus menyalakan XAMPP terlebih dahulu
 19. Kita Coba Untuk Delete Data Dan Akan Muncul Alert Seperti Ini " Apakah Anda Yakin Akan Menghapus Data" ?
 
 
+![image](https://user-images.githubusercontent.com/62318719/87696238-63d81d80-c745-11ea-9280-9a4212a44a40.png)
+
+
+20. Setelah Kita Klik OK Tampilan Berubah Seperti Ini Data Yang Sudah Di Delete Akan Terhapus
+
+
 
 
 
