@@ -20,6 +20,14 @@ Sebelum memulai kita harus menyalakan XAMPP terlebih dahulu
 
 ![image](https://user-images.githubusercontent.com/62318719/87689556-38513500-c73d-11ea-8c08-6bdb4bcf2341.png)
 
-2. Ini hasil coodingan saya pada 
+
+
+![image](https://user-images.githubusercontent.com/62318719/87689757-73536880-c73d-11ea-91fa-a960838e1333.png)
+
+
+
+2. Ini hasil coodingan saya pada user_view.php
+
+
 
 
