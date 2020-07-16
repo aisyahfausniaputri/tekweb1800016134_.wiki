@@ -65,6 +65,12 @@ Sebelum memulai kita harus menyalakan XAMPP terlebih dahulu
 
 8. Setelah itu, jika kita langsung mengklik Login tanpa mengisi kolom terlebih dahulu maka tampilan akan menjelaskan seperti di bawah ini
 
+![image](https://user-images.githubusercontent.com/62318719/87693209-88ca9180-c741-11ea-9bb9-d3e40897c91c.png)
+
+
+9. Tampilan Email Dan Password Pada Database Yang Akan Kita Gunakan Untuk Login CRUD
+
+
 
 
 
