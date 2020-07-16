@@ -113,6 +113,12 @@ Sebelum memulai kita harus menyalakan XAMPP terlebih dahulu
 17. Kita Ubah Menjadi Namanya Putriaqila Dan Emailnya Yunanaja@gmail.com, Kemudian Kita Klik Simpan Data
 
 
+![image](https://user-images.githubusercontent.com/62318719/87695756-be24ae80-c744-11ea-92cb-2c9b8f8cb8dc.png)
+
+
+18. Tampilan Akan Berubah Seperti Ini Setelah Kita Edit Data (Update)
+
+
 
 
 
