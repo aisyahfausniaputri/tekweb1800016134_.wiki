@@ -60,6 +60,14 @@ Sebelum memulai kita harus menyalakan XAMPP terlebih dahulu
 7. Selanjutnya, saya akan menunjukkan tampilan pada Login Form Dengan CRUD
 
 
+![image](https://user-images.githubusercontent.com/62318719/87692824-0a6def80-c741-11ea-81bb-822bd2cd5845.png)
+
+
+8. Setelah itu, jika kita langsung mengklik Login tanpa mengisi kolom terlebih dahulu maka tampilan akan menjelaskan seperti di bawah ini
+
+
+
+
 
 
 
