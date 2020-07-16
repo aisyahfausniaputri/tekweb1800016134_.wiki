@@ -130,7 +130,13 @@ Sebelum memulai kita harus menyalakan XAMPP terlebih dahulu
 20. Setelah Kita Klik OK Tampilan Berubah Seperti Ini Data Yang Sudah Di Delete Akan Terhapus
 
 
+![image](https://user-images.githubusercontent.com/62318719/87696421-9eda5100-c745-11ea-80fb-97fa050b13fc.png)
 
+
+
+                                               
+
+                                                             ~ TERIMA KASIH ~
 
 
 
