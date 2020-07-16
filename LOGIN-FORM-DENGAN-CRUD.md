@@ -50,6 +50,11 @@ Sebelum memulai kita harus menyalakan XAMPP terlebih dahulu
 
 6. Ini hasil coodingan saya pada User.php
 
+![image](https://user-images.githubusercontent.com/62318719/87692181-4fdded00-c740-11ea-81dc-cab62570b3f7.png)
+
+
+
+
 
 
 
